@@ -1,7 +1,5 @@
 # 常见编译错误集合
 
-Welcome to the ebf_6ull_linux wiki!
-
 > **为了避免编译出现奇奇怪怪的问题，强烈建议开发者直接从GitHub或者gitee直接拉取源码到linux，不要使用Windows拉取后再拷贝到linux中！！**
 
 ## 错误1：`lzop:not fount`
